@@ -7,7 +7,7 @@ yum -y install wget
 
 wget -N --no-check-certificate https://raw.githubusercontent.com/codeauthorization/awesome-shell/master/ssr.sh
 
-chmod -x ssr.sh
+chmod u+x ssr.sh
 
 ./ssr.sh
 ```
@@ -16,7 +16,7 @@ You could use the following shell to make your ssr service faster.
 ```bash
 wget -N --no-check-certificate https://raw.githubusercontent.com/codeauthorization/awesome-shell/master/bbr.sh
 
-chmod -x bbr.sh
+chmod u+x bbr.sh
 
 ./bbr.sh
 ```
