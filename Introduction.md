@@ -2,6 +2,8 @@ First, you should have a connectable service.
 
 Then type the following bash to install ssr service
 
+you need a machine which linux version is centos6 
+
 ```bash
 yum -y install wget
 
